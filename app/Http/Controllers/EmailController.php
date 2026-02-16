@@ -8,10 +8,7 @@ use App\Mail\PurchaseEmail;
 
 class EmailController extends Controller
 {
-    /**
-     * PREVIEW DEL CORREO
-     * Se usa para renderizar el HTML del email en el navegador o Postman
-     */
+
     public function preview(Request $request)
     {
         $data = [
@@ -35,10 +32,7 @@ class EmailController extends Controller
         return view('EmailPreview', $data);
     }
 
-    /**
-     * ENVÍO REAL DEL CORREO
-     * Se consume desde Postman (API)
-     */
+
     public function send(Request $request)
     {
         $request->validate([
